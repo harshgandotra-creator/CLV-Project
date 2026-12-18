@@ -55,7 +55,7 @@ model = load_model()
 # APPLICATION TITLE
 # =====================================
 
-st.title("🤖 Cutomer type Prediction Prediction System")
+st.title("🤖 Cutomer type Prediction System")
 
 st.write(
     "Enter the input features below to generate predictions "
