@@ -7,17 +7,17 @@ from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import LabelEncoder
 import joblib
 import datetime
-# df=pd.read_csv(r'data\orders.csv')
+df=pd.read_csv(r"data/orders.csv")
 
 
-import pandas as pd
-from pathlib import Path
+# import pandas as pd
+# from pathlib import Path
 
-BASE_DIR = Path(__file__).resolve().parent
+# BASE_DIR = Path(__file__).resolve().parent
 
-file_path = BASE_DIR / "data" / "orders.csv"
+# file_path = BASE_DIR / "data" / "orders.csv"
 
-df = pd.read_csv(file_path)
+# df = pd.read_csv(file_path)
 
 
 
