@@ -7,7 +7,21 @@ from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import LabelEncoder
 import joblib
 import datetime
-df=pd.read_csv(r'data\orders.csv')
+# df=pd.read_csv(r'data\orders.csv')
+
+
+import pandas as pd
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+
+file_path = BASE_DIR / "data" / "orders.csv"
+
+df = pd.read_csv(file_path)
+
+
+
+
 customers=df.groupby('customer_id')['order_id'].count().reset_index()
 customers=customers.rename(columns={'order_id':'count'})
 repeat_customer=customers[customers['count']>1]
